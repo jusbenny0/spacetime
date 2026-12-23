@@ -3,7 +3,8 @@ name: Build and test
 # runs when a pull request is opened, and again for each new commit pushed to it
 # (also by hand from the Actions tab, and before a release)
 on:
-  pull_request:
+  push:
+    branches: ["ci/**"]
   workflow_dispatch:
   workflow_call:
 
