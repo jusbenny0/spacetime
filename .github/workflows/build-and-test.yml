@@ -4,6 +4,8 @@ name: Build and test
 # (also by hand from the Actions tab, and before a release)
 on:
   pull_request:
+  push:
+    branches: [ci/every-weekday-dev]
   workflow_dispatch:
   workflow_call:
 
